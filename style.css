@@ -1,0 +1,112 @@
+/* ===== ESTILO GENERAL ===== */
+body {
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== CARTA ===== */
+.carta {
+    background: #fffafc;
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+    color: #e91e63;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+/* ===== GIF ===== */
+.gif {
+    width: 200px;
+    margin: 15px 0;
+    border-radius: 15px;
+}
+
+/* ===== TEXTO DE LA CARTA ===== */
+.texto-carta {
+    font-size: 17px;
+    color: #444;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* ===== BOTÓN ===== */
+button {
+    margin-top: 20px;
+    padding: 10px 22px;
+    border: none;
+    background-color: #e91e63;
+    color: white;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #d81b60;
+}
+
+/* ===== MENSAJE FINAL ===== */
+.mensaje-final {
+    margin-top: 18px;
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* ===== OCULTO ===== */
+.oculto {
+    display: none;
+}
+
+/* ===== 📱 RESPONSIVE PARA TELÉFONOS ===== */
+@media (max-width: 480px) {
+
+    body {
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .carta {
+        width: 100%;
+        max-width: 360px;
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .gif {
+        width: 160px;
+    }
+
+    .texto-carta {
+        font-size: 15px;
+        line-height: 1.4;
+    }
+
+    button {
+        width: 100%;
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .mensaje-final {
+        font-size: 16px;
+    }
+}
